@@ -1,0 +1,22 @@
+# Bases de datos generadas automáticamente — cada usuario las crea al correr el proyecto
+*.db
+
+# Logs del experimento — datos generados, no forman parte del código fuente
+log_transacciones.csv
+log_transacciones_sincrono.csv
+
+# Caché de Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Archivos temporales del sistema
+.DS_Store
+Thumbs.db
+
+# Variables de entorno (si se usan en el futuro)
+.env
+
+# Archivos temporales del editor
+*.tmp.*
+.claude/

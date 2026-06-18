@@ -1,0 +1,177 @@
+[
+    {
+        "codigo": "PRD_001",
+        "nombre": "Agua purificada 500ml",
+        "categoria": "Bebidas",
+        "costo_unitario": 0.15,
+        "codigo_barras": "2000000000015"
+    },
+    {
+        "codigo": "PRD_002",
+        "nombre": "Jugo de naranja natural 250ml",
+        "categoria": "Bebidas",
+        "costo_unitario": 0.75,
+        "codigo_barras": "2000000000022"
+    },
+    {
+        "codigo": "PRD_003",
+        "nombre": "Gaseosa cola 600ml",
+        "categoria": "Bebidas",
+        "costo_unitario": 1.2,
+        "codigo_barras": "2000000000039"
+    },
+    {
+        "codigo": "PRD_004",
+        "nombre": "Arroz blanco 1kg",
+        "categoria": "Abarrotes",
+        "costo_unitario": 0.85,
+        "codigo_barras": "2000000000046"
+    },
+    {
+        "codigo": "PRD_005",
+        "nombre": "Aceite vegetal 1 litro",
+        "categoria": "Abarrotes",
+        "costo_unitario": 2.5,
+        "codigo_barras": "2000000000053"
+    },
+    {
+        "codigo": "PRD_006",
+        "nombre": "Sal yodada 500g",
+        "categoria": "Abarrotes",
+        "costo_unitario": 0.45,
+        "codigo_barras": "2000000000060"
+    },
+    {
+        "codigo": "PRD_007",
+        "nombre": "Fideos spaghetti 500g",
+        "categoria": "Abarrotes",
+        "costo_unitario": 0.95,
+        "codigo_barras": "2000000000077"
+    },
+    {
+        "codigo": "PRD_008",
+        "nombre": "Atún en lata 180g",
+        "categoria": "Abarrotes",
+        "costo_unitario": 1.8,
+        "codigo_barras": "2000000000084"
+    },
+    {
+        "codigo": "PRD_009",
+        "nombre": "Azúcar blanca 1kg",
+        "categoria": "Abarrotes",
+        "costo_unitario": 1.1,
+        "codigo_barras": "2000000000091"
+    },
+    {
+        "codigo": "PRD_010",
+        "nombre": "Leche entera 1 litro",
+        "categoria": "Lácteos",
+        "costo_unitario": 0.95,
+        "codigo_barras": "2000000000107"
+    },
+    {
+        "codigo": "PRD_011",
+        "nombre": "Yogur natural 200g",
+        "categoria": "Lácteos",
+        "costo_unitario": 1.25,
+        "codigo_barras": "2000000000114"
+    },
+    {
+        "codigo": "PRD_012",
+        "nombre": "Queso fresco 250g",
+        "categoria": "Lácteos",
+        "costo_unitario": 2.4,
+        "codigo_barras": "2000000000121"
+    },
+    {
+        "codigo": "PRD_013",
+        "nombre": "Mantequilla 250g",
+        "categoria": "Lácteos",
+        "costo_unitario": 3.8,
+        "codigo_barras": "2000000000138"
+    },
+    {
+        "codigo": "PRD_014",
+        "nombre": "Jabón de baño 100g",
+        "categoria": "Cuidado personal",
+        "costo_unitario": 0.85,
+        "codigo_barras": "2000000000145"
+    },
+    {
+        "codigo": "PRD_015",
+        "nombre": "Shampoo 400ml",
+        "categoria": "Cuidado personal",
+        "costo_unitario": 4.2,
+        "codigo_barras": "2000000000152"
+    },
+    {
+        "codigo": "PRD_016",
+        "nombre": "Papel higiénico paquete x4",
+        "categoria": "Limpieza",
+        "costo_unitario": 3.9,
+        "codigo_barras": "2000000000169"
+    },
+    {
+        "codigo": "PRD_017",
+        "nombre": "Detergente en polvo 500g",
+        "categoria": "Limpieza",
+        "costo_unitario": 4.75,
+        "codigo_barras": "2000000000176"
+    },
+    {
+        "codigo": "PRD_018",
+        "nombre": "Desinfectante multiusos 1L",
+        "categoria": "Limpieza",
+        "costo_unitario": 5.5,
+        "codigo_barras": "2000000000183"
+    },
+    {
+        "codigo": "PRD_019",
+        "nombre": "Licuadora 2 litros",
+        "categoria": "Electrónica",
+        "costo_unitario": 38.5,
+        "codigo_barras": "2000000000190"
+    },
+    {
+        "codigo": "PRD_020",
+        "nombre": "Plancha de ropa 1200W",
+        "categoria": "Electrónica",
+        "costo_unitario": 45.0,
+        "codigo_barras": "2000000000206"
+    },
+    {
+        "codigo": "PRD_021",
+        "nombre": "Televisor LED 32\"",
+        "categoria": "Electrónica",
+        "costo_unitario": 285.0,
+        "codigo_barras": "2000000000213"
+    },
+    {
+        "codigo": "PRD_022",
+        "nombre": "Colchón 2 plazas",
+        "categoria": "Muebles y hogar",
+        "costo_unitario": 320.0,
+        "codigo_barras": "2000000000220"
+    },
+    {
+        "codigo": "PRD_023",
+        "nombre": "Cocina de gas 4 hornillas",
+        "categoria": "Muebles y hogar",
+        "costo_unitario": 480.0,
+        "codigo_barras": "2000000000237"
+    },
+    {
+        "codigo": "PRD_024",
+        "nombre": "Refrigeradora 250 litros",
+        "categoria": "Muebles y hogar",
+        "costo_unitario": 850.0,
+        "codigo_barras": "2000000000244"
+    },
+    {
+        "codigo": "PRD_025",
+        "nombre": "Aire acondicionado 12000 BTU",
+        "categoria": "Muebles y hogar",
+        "costo_unitario": 1600.0,
+        "codigo_barras": "2000000000251"
+    }
+]

@@ -1,0 +1,110 @@
+[
+    {
+        "codigo": "SUC_01",
+        "nombre": "Sucursal Quito",
+        "ciudad": "Quito",
+        "zona": "Sierra Norte"
+    },
+    {
+        "codigo": "SUC_02",
+        "nombre": "Sucursal Guayaquil",
+        "ciudad": "Guayaquil",
+        "zona": "Costa Centro"
+    },
+    {
+        "codigo": "SUC_03",
+        "nombre": "Sucursal Cuenca",
+        "ciudad": "Cuenca",
+        "zona": "Sierra Sur"
+    },
+    {
+        "codigo": "SUC_04",
+        "nombre": "Sucursal Ambato",
+        "ciudad": "Ambato",
+        "zona": "Sierra Centro"
+    },
+    {
+        "codigo": "SUC_05",
+        "nombre": "Sucursal Santo Domingo",
+        "ciudad": "Santo Domingo",
+        "zona": "Costa Norte"
+    },
+    {
+        "codigo": "SUC_06",
+        "nombre": "Sucursal Manta",
+        "ciudad": "Manta",
+        "zona": "Costa Centro"
+    },
+    {
+        "codigo": "SUC_07",
+        "nombre": "Sucursal Ibarra",
+        "ciudad": "Ibarra",
+        "zona": "Sierra Norte"
+    },
+    {
+        "codigo": "SUC_08",
+        "nombre": "Sucursal Riobamba",
+        "ciudad": "Riobamba",
+        "zona": "Sierra Centro"
+    },
+    {
+        "codigo": "SUC_09",
+        "nombre": "Sucursal Loja",
+        "ciudad": "Loja",
+        "zona": "Sierra Sur"
+    },
+    {
+        "codigo": "SUC_10",
+        "nombre": "Sucursal Esmeraldas",
+        "ciudad": "Esmeraldas",
+        "zona": "Costa Norte"
+    },
+    {
+        "codigo": "SUC_11",
+        "nombre": "Sucursal Machala",
+        "ciudad": "Machala",
+        "zona": "Costa Sur"
+    },
+    {
+        "codigo": "SUC_12",
+        "nombre": "Sucursal Portoviejo",
+        "ciudad": "Portoviejo",
+        "zona": "Costa Centro"
+    },
+    {
+        "codigo": "SUC_13",
+        "nombre": "Sucursal Latacunga",
+        "ciudad": "Latacunga",
+        "zona": "Sierra Centro"
+    },
+    {
+        "codigo": "SUC_14",
+        "nombre": "Sucursal Babahoyo",
+        "ciudad": "Babahoyo",
+        "zona": "Costa Centro"
+    },
+    {
+        "codigo": "SUC_15",
+        "nombre": "Sucursal Quevedo",
+        "ciudad": "Quevedo",
+        "zona": "Costa Centro"
+    },
+    {
+        "codigo": "SUC_16",
+        "nombre": "Sucursal Nueva Loja",
+        "ciudad": "Nueva Loja",
+        "zona": "Amazonía Norte"
+    },
+    {
+        "codigo": "SUC_17",
+        "nombre": "Sucursal Tulcán",
+        "ciudad": "Tulcán",
+        "zona": "Sierra Norte"
+    },
+    {
+        "codigo": "SUC_18",
+        "nombre": "Sucursal Milagro",
+        "ciudad": "Milagro",
+        "zona": "Costa Centro"
+    }
+]
