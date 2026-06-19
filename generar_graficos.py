@@ -125,11 +125,15 @@ def calcular_tasas(df, nombre_modelo):
         # Total efectivamente entregado (directo + forward)
         entregadas_total = enviadas + enviado_forward
 
+        # Pendientes reales = filas PENDIENTE sin su correspondiente FORWARD
+        # Después del ciclo completo de forward esto debe ser 0
+        pendientes_reales = max(0, pendientes - enviado_forward)
+
         resumen[escenario] = {
             "total":            total,
             "enviadas":         enviadas,
             "perdidas":         perdidas,
-            "pendientes":       pendientes,
+            "pendientes":       pendientes_reales,
             "enviado_forward":  enviado_forward,
             "entregadas_total": entregadas_total,
             "tasa_entrega":     round((entregadas_total / total) * 100, 1),
@@ -340,7 +344,7 @@ def grafica_tabla_resumen(resumen_async, resumen_sync):
             # Async
             str(datos_a.get("total", "-")),
             str(datos_a.get("entregadas_total", "-")),
-            str(datos_a.get("pendientes", "-")),
+            str(datos_a.get("enviado_forward", "-")),
             str(datos_a.get("tasa_entrega", "-")) + "%",
             # Sync
             str(datos_s.get("total", "-")),
@@ -356,8 +360,8 @@ def grafica_tabla_resumen(resumen_async, resumen_sync):
 
     encabezados = [
         "Escenario",
-        "A: Total", "A: Entregadas", "A: Pendientes", "A: Tasa",
-        "S: Total", "S: Enviadas",   "S: Perdidas",   "S: Tasa"
+        "A: Total", "A: Entregadas", "A: Via FORWARD", "A: Tasa",
+        "S: Total", "S: Enviadas",   "S: Perdidas",    "S: Tasa"
     ]
 
     fig, ax = plt.subplots(figsize=(14, len(filas) * 1.2 + 2.5))
