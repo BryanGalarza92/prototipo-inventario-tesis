@@ -122,22 +122,25 @@ def calcular_tasas(df, nombre_modelo):
         pendientes       = len(subset[subset["estado_final"] == "PENDIENTE"])
         enviado_forward  = len(subset[subset["estado_final"] == "ENVIADO_FORWARD"])
 
-        # Total efectivamente entregado (directo + forward)
+        # Total de transacciones ÚNICAS: excluir filas ENVIADO_FORWARD porque son
+        # la misma transacción que ya aparece como PENDIENTE — no son TX nuevas
+        total_unico = enviadas + pendientes + perdidas
+
+        # Transacciones entregadas = directas + las que pasaron por FORWARD
         entregadas_total = enviadas + enviado_forward
 
-        # Pendientes reales = filas PENDIENTE sin su correspondiente FORWARD
-        # Después del ciclo completo de forward esto debe ser 0
+        # Pendientes reales = PENDIENTE que aún no tienen su FORWARD correspondiente
         pendientes_reales = max(0, pendientes - enviado_forward)
 
         resumen[escenario] = {
-            "total":            total,
+            "total":            total_unico,
             "enviadas":         enviadas,
             "perdidas":         perdidas,
             "pendientes":       pendientes_reales,
             "enviado_forward":  enviado_forward,
             "entregadas_total": entregadas_total,
-            "tasa_entrega":     round((entregadas_total / total) * 100, 1),
-            "tasa_perdida":     round((perdidas / total) * 100, 1),
+            "tasa_entrega":     round((entregadas_total / total_unico) * 100, 1) if total_unico > 0 else 0,
+            "tasa_perdida":     round((perdidas / total_unico) * 100, 1) if total_unico > 0 else 0,
         }
 
     print("Resumen " + nombre_modelo + ":")
